@@ -1,0 +1,32 @@
+{
+  "P001": {
+    "name": "Sneha Kulkarni",
+    "height": 1.6,
+    "weight": 45,
+    "marks": 88
+  },
+  "P002": {
+    "name": "Ravi Mehta",
+    "height": 1.75,
+    "weight": 85,
+    "marks": 72
+  },
+  "P003": {
+    "name": "Arjun Verma",
+    "height": 1.8,
+    "weight": 95,
+    "marks": 91
+  },
+  "P004": {
+    "name": "Neha Sinha",
+    "height": 1.55,
+    "weight": 75,
+    "marks": 65
+  },
+  "P005": {
+    "name": "Ananya Sharma",
+    "height": 1.65,
+    "weight": 90,
+    "marks": 84
+  }
+}
